@@ -3,5 +3,7 @@
 2. Click the "Download ZIP" button.
 
 
+***
+
 [Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation Intro)
 
