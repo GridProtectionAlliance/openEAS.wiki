@@ -13,4 +13,4 @@ Both demonstration implementations incorporate proprietary algorithms developed 
 
 The openEAS template is developed using the concept of a ‘sandbox’, which is an isolated computing resource to protect other processes. The template code is located on Github in a file called ‘openEAS-master.zip’.
 
-[Home](Home)  [Benefits](Benefits)
+[Home](Home) -- [Benefits](Benefits)
