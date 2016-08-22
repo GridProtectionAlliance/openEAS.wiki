@@ -1,6 +1,4 @@
-## Benefits and Value
-
-### Benefits
+## Benefits
 
 * protect intellectual property through use DLLs
 * enable proprietary licensing of analytics within the open-source openXDA ecosystem
@@ -8,7 +6,7 @@
 * avoid stability risk to operation openXDA implementations
 * rapidly deploy algorithms developed through research into a production environment for additional testing and evaluation
 
-### Value
+## Value
 
 * quickly obtain production results from research algorithms
 * reduce barriers for integration of proprietary systems with openXDA
