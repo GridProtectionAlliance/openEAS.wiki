@@ -1,3 +1,0 @@
-# openEAS
-
-Intro text
