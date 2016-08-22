@@ -10,6 +10,9 @@ For some analytics, deployment within the openEAS template can represent the fin
 
 ## Contents
 
+* [Description](Description)
+* [Benefits](Benefits)
+
 
 
 
