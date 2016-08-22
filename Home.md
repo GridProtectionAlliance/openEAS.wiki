@@ -4,7 +4,7 @@ openEAS provides a Visual Studio template for rapidly developing stand-alone, au
 
 Researchers using the openEAS template can quickly deploy a [MatLab DLL](http://www.mathworks.com/matlabcentral/answers/164490-how-to-create-a-dll-from-a-matlab-code?) as a MS Windows Service that uses disturbance waveform data from openXDA as the data source.  
 
-For some analytics, deployment within the openEAS template can represent the final production version of the analytic. However, more many analytics openEAS deployment will represent the next step on a trajectory to implement the analytic in a higher-performance language.  
+For some analytics, deployment within the openEAS template can represent the final production version of the analytic. However, for many analytics openEAS deployment of a research-grade MatLab DLL represents the next step on a trajectory to implement the analytic in a higher-performance language.  
 
 ## Contents
 
