@@ -2,6 +2,8 @@
 
 2. Click the "Download ZIP" button.
 
+![Download Zip Image](http://www.gridprotectionalliance.org/images/products/openEAS/downloadzip.png)
+
 
 ***
 
