@@ -11,16 +11,77 @@ This step requires writing code.  The best way to see how this works is by examp
 ## Modifying "Sandbox Operation"
 
 * Override "Prepare"
- * Required: No.
+ * Required: NO
  * Purpose: To preposition static data from the openXDA database in memory to enhance performance.  For example, "event types" as defined in the data base.
  * Pseudo Code: create a dictionary type (look-up table) to hold key-value pairs to associate event-type-ID and event-type-name; execute a query to load this data.
 
-![Prepare Image](http://www.gridprotectionalliance.org/images/products/openEAS/prepair.png)
+* Override "Execute"
+ * Required: YES
+ * Purpose: Create input arrays, call DLL, store results in memory
+ * Example:
 
+        public override void Execute(MeterDataSet meterDataSet)
+        {
+            CycleDataResource cycleDataResource;
 
+            Log.InfoFormat("Processing {0} waveforms from {1}...", meterDataSet.DataSeries.Count, meterDataSet.Meter.Name);
 
-* Override "Execute" -- 
-![Execute Image](http://www.gridprotectionalliance.org/images/products/openEAS/execute.png)
+            cycleDataResource = meterDataSet.GetResource<CycleDataResource>();
+
+            for (int i = 0; i < cycleDataResource.DataGroups.Count; i++)
+            {
+                int eventID = GetEventID(meterDataSet.FileGroup, cycleDataResource.DataGroups[i]);
+
+                if (eventID < 0)
+                    continue;
+
+                VIDataGroup viDataGroup = cycleDataResource.VIDataGroups[i];
+
+                using (MWArray tv = new MWNumericArray(viDataGroup.VA.DataPoints.Count, 1, GetTimeArray(viDataGroup.VA)))
+                using (MWArray va = new MWNumericArray(viDataGroup.VA.DataPoints.Count, 1, GetValueArray(viDataGroup.VA)))
+                using (MWArray vb = new MWNumericArray(viDataGroup.VB.DataPoints.Count, 1, GetValueArray(viDataGroup.VB)))
+                using (MWArray vc = new MWNumericArray(viDataGroup.VC.DataPoints.Count, 1, GetValueArray(viDataGroup.VC)))
+                using (MWArray ti = new MWNumericArray(viDataGroup.IA.DataPoints.Count, 1, GetTimeArray(viDataGroup.IA)))
+                using (MWArray ia = new MWNumericArray(viDataGroup.IA.DataPoints.Count, 1, GetValueArray(viDataGroup.IA)))
+                using (MWArray ib = new MWNumericArray(viDataGroup.IB.DataPoints.Count, 1, GetValueArray(viDataGroup.IB)))
+                using (MWArray ic = new MWNumericArray(viDataGroup.IC.DataPoints.Count, 1, GetValueArray(viDataGroup.IC)))
+                using (MWArray ovNSPC = new MWNumericArray(Math.Round(viDataGroup.VA.SampleRate / m_systemFrequency)))
+                using (MWArray oiNSPC = new MWNumericArray(Math.Round(viDataGroup.IA.SampleRate / m_systemFrequency)))
+                using (Class1 class1 = new Class1())
+                {
+                    MWArray[] arrays = class1.frootICFDmodule(9, tv, va, vb, vc, ti, ia, ib, ic, ovNSPC, oiNSPC);
+
+                    try
+                    {
+                        ICFResult result = new ICFResult();
+
+                        result.EventID = eventID;
+                        result.IsDataError = Convert.ToBoolean(arrays[0].ScalarAsObject());
+                        result.ICFState = (ICFState)Convert.ToInt32(arrays[1].ScalarAsObject());
+                        result.ConfidenceLevel = (ConfidenceLevel)Convert.ToInt32(arrays[2].ScalarAsObject());
+                        result.Phase = (char)('A' + Convert.ToInt32(arrays[3].ScalarAsObject()) - 1);
+                        result.EventCount = Convert.ToInt32(arrays[4].ScalarAsObject());
+                        result.Events = new ICFEvent[result.EventCount];
+
+                        for (int evt = 0; evt < result.EventCount; evt++)
+                        {
+                            result.Events[evt] = new ICFEvent();
+                            result.Events[evt].PhaseAngle = Convert.ToDouble(arrays[5][1, 1 + evt].ScalarAsObject());
+                            result.Events[evt].Time = Convert.ToDouble(arrays[6][1, 1 + evt].ScalarAsObject());
+                            result.Events[evt].DurationCycles = Convert.ToDouble(arrays[7][1, 1 + evt].ScalarAsObject());
+                            result.Events[evt].PeakFaultCurrent = Convert.ToDouble(arrays[8][1, 1 + evt].ScalarAsObject());
+                        }
+
+                        m_results.Add(result);
+                    }
+                    finally
+                    {
+                        foreach (MWArray array in arrays)
+                            array.Dispose();
+                    }
+                }
+            }
+        }
 
 * Override "Load" -- 
 ![Load Image](http://www.gridprotectionalliance.org/images/products/openEAS/load.png)
