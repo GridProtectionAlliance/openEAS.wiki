@@ -7,8 +7,8 @@ Once VS is installed, clicking on the solution file (MAService.sln) will open th
 The Solution Explorer way to manage Project Files in VS and it is among the most important VS tools to master. If you don’t see the Solution Explorer, click "View" in the menu, then "Solution Explorer".
 
 There are four projects in the MAService solution -- the primary service and three supporting projects.
-* The Project Administrator's Console (MAServiceConsole)
-* Setup for the Service (MAServiceSetup)
+* The Administrator's Console (MAServiceConsole)
+* The installation package for the service (MAServiceSetup)
 * The DLL itself (MAServiceSandBox)
 
 
