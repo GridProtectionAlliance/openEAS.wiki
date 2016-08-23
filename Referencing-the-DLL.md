@@ -1,6 +1,6 @@
 [Previous Step](Analytic Intro)
 
-A project template which implements this process is provided the Project Solution under the "Libraries" folder. There are two C# files provided.
+A template which implements inclusion of DLL is provided the Project Solution under the "Libraries" folder. There are two C# files provided.
 * MAServiceSandBoxOperation.cs
 * MAServiceSandBoxWriter.cs
 
