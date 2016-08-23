@@ -9,7 +9,7 @@ The Solution Explorer way to manage Project Files in VS and it is among the most
 There are four projects in the MAService solution -- the primary service and three supporting projects.
 * The Project Administrator's Console (MAServiceConsole)
 * Setup for the Service (MAServiceSetup)
-* Unknown
+* The DLL itself (MAServiceSandBox)
 
 
 ![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
