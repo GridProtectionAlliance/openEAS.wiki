@@ -9,7 +9,7 @@
 ![Project Folder Image](http://www.gridprotectionalliance.org/images/products/openEAS/projectfolder.png)
 
 
-
+[Next Step](Installation Prep)
 
 ***
 
