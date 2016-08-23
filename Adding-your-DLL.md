@@ -8,6 +8,15 @@ Of course, these names can be changed to something more meaningful.  However, th
 
 ## Modifying "Sandbox Operation"
 
+* Override "Prepare" -- 
+![Prepare Image](http://www.gridprotectionalliance.org/images/products/openEAS/prepair.png)
+
+
+* Override "Execute" -- 
+![Execute Image](http://www.gridprotectionalliance.org/images/products/openEAS/execute.png)
+
+* Override "Load" -- 
+![Load Image](http://www.gridprotectionalliance.org/images/products/openEAS/load.png)
 
 
 ## Modifying "Sandbox Writer"
