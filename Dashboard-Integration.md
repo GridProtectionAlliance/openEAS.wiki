@@ -1,6 +1,6 @@
 [Previous Step](Referencing the DLL)
 
-Data stored in the openXDA database by the MAService can be displayed in the PQ Dashboard.
+Data stored in the openXDA database by the MAService can be displayed in the PQ Dashboard through a few simple steps.
 
 To build a webpage for MAService data, locate the file "EASDetailsTemplate.aspx" in the Open PQ Dashboard solution.  Copy and paste this page to a meaningful name, e.g., "MASDetail.aspx" as shown below:
 
