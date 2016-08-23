@@ -1,4 +1,4 @@
-[Previous Step](Analytics Intro)
+[Previous Step](Analytic Intro)
 
 A project template which implements this process is provided the Project Solution under the "Libraries" folder. There are two C# files provided.
 * MAServiceSandBoxOperation.cs
@@ -17,4 +17,4 @@ Of course, these names can be changed to something more meaningful.  However, th
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Analytics Intro](Analytics Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Analytic Intro](Analytics Intro)
