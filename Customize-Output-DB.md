@@ -2,7 +2,7 @@
 
 ## Save Results in openXDA
 
-A database table is used to receive data from analytic. The "MAService.sql" file under the "Data" folder in the project solution is used to define that output database table as shown below:
+An openXDA database table is used to receive data from analytic. The "MAService.sql" file under the "Data" folder in the project solution is used to create that output database table as shown below:
 
 ![Solution Explorer Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer3.png) 
 
