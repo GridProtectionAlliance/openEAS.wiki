@@ -26,7 +26,7 @@ After making these changes, the procedure looks like:
 Note that this SQL function can be used as-is or can be modified to return a value based on some other specified event criteria. 
 
 
-[Next Step](Referencing the DLL)
+[Next Step](Analytic Intro)
 
 ***
 
