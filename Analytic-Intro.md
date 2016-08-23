@@ -8,7 +8,7 @@ Using the openECA template requires planning / design to enable sending data to 
 * Develop the logic for invoking your DLL in openEAS.  The default logic is to process all events in openEAS soon after they are available in openXDA
 * Construct the DLL input arrays from the event data in openXDA
 * Invoke the DLL
-* Handle DLL results saving them in openXDA (DLL ID (openECA instance ID), EventID, Result-key, Result-value)
+* Handle DLL results -- saving them in openXDA (DLL ID (openECA instance ID), EventID, Result-key, Result-value)
 * Optionally provide notifications -- such as an email -- based on these results.
 * Display the results saved in openXDA in the PQ Dashboard
 
