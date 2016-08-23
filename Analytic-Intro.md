@@ -23,7 +23,7 @@ Using the openECA template requires planning / design to enable sending data to 
 * "Have valid results" for the analytic process
 *  ... plus the scalar results.
 
-[Next Step]()
+[Next Step](Referencing the DLL)
 
 ***
 
