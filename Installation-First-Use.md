@@ -15,7 +15,7 @@ There are four projects in the MAService solution -- the primary service and thr
 ![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
 
 
-[Next Step](Customize Port)
+[Next Step](Customize App.config)
 
 ***
 
