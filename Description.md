@@ -2,7 +2,7 @@ openEAS is a Visual Studio development template for a Windows Service that embed
 
 openEAS is designed to facilitate and simplify the process of incorporating research-grade analytics into openXDA while isolating openXDA from potential issues that could be introduced by them. Implementations of openEAS can take advantage of analytics developed in Matlab or other platforms without modifying core openXDA code. 
 
-To demonstrate the openEAS concept, two implementations of openEAS have been developed with EPRI funding:
+To demonstrate the openEAS concept and confirm that the template provided performs as expected, two implementations of openEAS have been developed with EPRI funding:
 
 1. incipient cable fault detection
 2. capacitor switching transients
