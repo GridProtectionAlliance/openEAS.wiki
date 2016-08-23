@@ -1,5 +1,7 @@
 [Previous Step](Customize Output DB)
 
+Using the openECA template requires planning / design to enable sending data to and retrieving data from the analytic.  The general steps are:
+
 * Develop your DLL that takes inputs (typically as arrays of values) and produces outputs (typically scalar values).
 * Develop the logic for invoking your DLL in openECA.  The default logic is to process all events in openECA.
 * Construct the DLL input arrays from the event data in openECA
