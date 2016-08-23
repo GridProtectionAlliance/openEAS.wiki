@@ -6,7 +6,7 @@ Once VS is installed, clicking on the solution file (MAService.sln) will open th
 
 ![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
 
-The Solution Explorer way to manage Project Files in VS and it is among the most important VS tools to master. If you don’t see the Solution Explorer, click "View" in the menu, then "Solution Explorer".
+The Solution Explorer is the way Files are managed in VS and it is among the most important VS tools to master. If you don’t see the Solution Explorer, click "View" in the menu, then "Solution Explorer".
 
 There are four projects in the MAService solution -- the primary service and three supporting projects.
 * The Administrator's Console (MAServiceConsole)
