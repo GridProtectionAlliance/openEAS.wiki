@@ -11,6 +11,7 @@ There are four projects in the MAService solution -- the primary service and thr
 * The installation package for the service (MAServiceSetup)
 * The DLL itself (MAServiceSandBox)
 
+The MAService solution also contains "Data" and "Dependencies".
 
 ![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
 
