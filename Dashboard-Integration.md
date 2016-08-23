@@ -2,9 +2,19 @@
 
 Data stored in the openXDA database by the MAService can be displayed in the PQ Dashboard.
 
-To create a webpage for MAService data, locate the file EASDetailsTemplate.aspx. By default, it is located in the PQDashboard install folder: C:\inetpub\wwwroot\PQDashboard. Rename a copy of EASDetailsTemplate.aspx to MASDetail.aspx as shown below.
+To build a webpage for MAService data, locate the file "EASDetailsTemplate.aspx" in the Open PQ Dashboard solution.  Copy and paste this page to a meaningful name, e.g., "MASDetail.aspx" as shown below:
 
-... more
+![PQDash Files Image](http://www.gridprotectionalliance.org/images/products/openEAS/pqdwebpage.png)
+
+To make this process easy, only the openEAS service name and table name is required. Logic in the Open PQ Dashboard takes care of the rest. Therefore, in the file "MASDetail.aspx" change the template default "ServiceName" which is the page title from "EAS Details" a title that's appropriate (e.g., MAS Details) and the table name from "SandBoxResults" to "MyResult" as shown below:
+
+![PQDash Files Image](http://www.gridprotectionalliance.org/images/products/openEAS/masdetail.png)
+
+Finally, you need to associate an icon (image file) with your analytic in the PQ Dashboard. This is done by placing an image in the ..\PQDashboard\images folder named the same as your service name.  e.g., MAService.png
+
+
+
+
 
 
 ***
