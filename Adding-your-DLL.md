@@ -6,7 +6,7 @@ A template which implements inclusion of a DLL is provided the Project Solution 
 
 Of course, these names can be changed to something more meaningful.  However, the examples below will continue to use these generic names.
 
-This step requires writing code.  The best way to see how this works is by example.  
+Unfortunately, at some point in this process you must write code to obtain the advantages of pulling data directly from openXDA. [TANSTAAFL](https://en.wikipedia.org/wiki/There_ain%27t_no_such_thing_as_a_free_lunch)  Yes, the code is a bit complex.  However, those experienced in working with .NET applications should be able to quickly implement a DLL based examples below. 
 
 ## Modifying "Sandbox Operation"
 
