@@ -1,6 +1,6 @@
 [Previous Step](Installation First Use)
 
-In the config file ...
+The Project Template includes as XML file called "App.config" under the folder
 
 In the "administrator's console" ...
 
