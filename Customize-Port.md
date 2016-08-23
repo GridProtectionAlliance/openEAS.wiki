@@ -1,8 +1,10 @@
 [Previous Step](Installation First Use)
 
-Text
+In the config file ...
 
-[Next Step]()
+In the "administrator's console" ...
+
+[Next Step](Customize Output DB)
 
 ***
 
