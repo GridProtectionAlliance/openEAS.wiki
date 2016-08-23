@@ -18,7 +18,7 @@ openECA is a development template for the [openXDA](https://github.com/GridProte
 After installation, you can then add [your analytic](Analytic Intro) and integrate it with the [Open PQ Dashboard](Dashboard Integration).
 
 
-[Next Step](Installation Download)
+[What's the first step?](Installation Download)
 ***
 
 [Home](Home) --- [Benefits](Benefits)
