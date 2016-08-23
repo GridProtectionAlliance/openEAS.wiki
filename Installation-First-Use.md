@@ -6,7 +6,7 @@ Once VS is installed, clicking on the solution file (MAService.sln) will open th
 
 The Solution Explorer is the tool used to navigate to project files and among the most important features to learn in VS. If you don’t see the Solution Explorer, click "View" in the menu, then "Solution Explorer".
 
-![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer.png)
+![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
 
 
 [Next Step](Customize Port)
