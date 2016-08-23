@@ -2,6 +2,8 @@ A project template which implements this process is provided the Project Solutio
 * MAServiceSandBoxOperation.cs
 * MAServiceSandBoxWriter.cs
 
+[Previous Step]()
+
 Of course, these names can be changed to something more meaningful.  However, the examples below will continue to use these generic names.
 
 ## Modifying "Sandbox Operation"
@@ -9,3 +11,10 @@ Of course, these names can be changed to something more meaningful.  However, th
 
 
 ## Modifying "Sandbox Writer"
+
+
+[Next Step]()
+
+***
+
+[Home](Home) --- [Benefits](Benefits) --- [Analytics Intro](Analytics Intro)
