@@ -15,9 +15,9 @@ To edit this file, double click on it.  As seen below, the default table name is
 Additional changes must be made to "MAService.sql" file if output will be displayed in the EPRI's Open PQ Dashboard. 
 
 Edit the ‘HasMAServiceResult’ function in "MAService.sql" by:
-* uncommenting the function by deleting all the ‘--’ from the beginning of each line
+* uncommenting the function by deleting all the ‘--’ characters from the beginning of each line
 * changing the name of the stored procedure to something meaningful. e.g., from "HasMAServiceResult" to "HasYaleCapResult".  It's changed below to "HasMyResult".
-* changing the name of the output table to that which was created above (e.g., "YaleCapResult")
+* changing the name of the output table to that which was created above. It's changed below to 'XDASandBox".
 
 After making these changes, the procedure looks like:
 
