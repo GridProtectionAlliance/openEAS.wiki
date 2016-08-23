@@ -1,4 +1,4 @@
-![openEAS Logo](http:\\www.gridprotectionalliance.org\images\products\openEAS.png)
+![openEAS Logo](http://www.gridprotectionalliance.org/images/products/openEAS.png)
 
 ## Introduction
 
