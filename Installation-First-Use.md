@@ -4,6 +4,8 @@ openEAS is a Microsoft Visual Studio project.  It requires use of the .NET 4.6 (
 
 Once VS is installed, clicking on the solution file (MAService.sln) will open the openEAS project template and your project is now ready to be customized to execute your analytic. If the project opened correctly, a window similar to the one below will be displayed in the right-frame of VS. 
 
+![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
+
 The Solution Explorer way to manage Project Files in VS and it is among the most important VS tools to master. If you don’t see the Solution Explorer, click "View" in the menu, then "Solution Explorer".
 
 There are four projects in the MAService solution -- the primary service and three supporting projects.
@@ -13,7 +15,6 @@ There are four projects in the MAService solution -- the primary service and thr
 
 The MAService solution also contains "Data" and "Dependencies".
 
-![VS Project Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer2.png)
 
 
 [Next Step](Customize App.config)
