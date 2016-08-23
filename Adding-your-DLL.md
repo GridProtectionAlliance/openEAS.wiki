@@ -84,8 +84,31 @@ Code Example:
            }
        }
       
-* Override "Load" -- 
-![Load Image](http://www.gridprotectionalliance.org/images/products/openEAS/load.png)
+* Override "Load"
+ * Required: YES
+ * Purpose: Move results from memory to the table created in openXDA that hold results
+
+
+Code Example:
+        public override void Load(DbAdapterContainer dbAdapterContainer)
+        {
+            int resultsCount = m_results.Count;
+            int resultID;
+
+            using (AdoDataConnection connection = new AdoDataConnection(dbAdapterContainer.Connection, typeof(SqlDataAdapter), false))
+            {
+                foreach (ICFResult result in m_results)
+                {
+                    connection.ExecuteNonQuery("INSERT INTO ICFResult(EventID, IsDataError, ICFState, ConfidenceLevel, Phase, EventCount) VALUES({0}, {1}, {2}, {3}, {4}, {5})", result.EventID, result.IsDataError, result.ICFState.ToString(), result.ConfidenceLevel.ToString(), result.Phase, result.EventCount);
+                    resultID = connection.ExecuteScalar<int>("SELECT @@IDENTITY");
+
+                    foreach (ICFEvent evt in result.Events)
+                        connection.ExecuteNonQuery("INSERT INTO ICFEvent(ICFResultID, PhaseAngle, Time, DurationCycles, PeakFaultCurrent) VALUES({0}, {1}, {2}, {3}, {4})", resultID, evt.PhaseAngle, evt.Time, evt.DurationCycles, evt.PeakFaultCurrent);
+                }
+            }
+
+            Log.InfoFormat("{0} results written to the database.", resultsCount);
+        }
 
 
 ## Modifying "Sandbox Writer"
