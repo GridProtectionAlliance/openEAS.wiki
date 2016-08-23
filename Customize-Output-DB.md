@@ -21,7 +21,7 @@ Edit the ‘HasMAServiceResult’ function in "MAService.sql" by:
 
 After making these changes, the procedure looks like:
 
-![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit2.png) 
+![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit3.png) 
 
 Note that this SQL function can be used as-is or can be modified to return a value based on some other specified event criteria. 
 
