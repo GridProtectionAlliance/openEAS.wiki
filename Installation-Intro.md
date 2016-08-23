@@ -10,10 +10,13 @@ openECA is a development template for the [openXDA](https://github.com/GridProte
 * [Download the project ZIP file](Installation Download)
 * [Extract the Files](Installation Prep)
 * [Prepare the project template for first use](Installation First Use)
+
+## Configuration Steps
 * [Configure the output ports](Customize Port)
 * [Configure the output database](Customize Output DB)
 
-
+## Include Your Analytic
+* [Step 1]()
 
 [Next Step](Installation Download)
 ***
