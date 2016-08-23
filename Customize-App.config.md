@@ -1,6 +1,6 @@
 [Previous Step](Installation First Use)
 
-## For MAService
+## For the MAService - Edit App.config
 
 The Project Template includes as XML file called "App.config" under the folder "MAService" in the solution explorer. This file contains several parameters than can be changed such as those for managing user security and communications buffer sizes.  
 
@@ -12,7 +12,7 @@ You edit "App.config" by double clicking on it.
 
 ![App.config Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/appconfigedit.png)
 
-## For MAServiceConsole
+## For the MAServiceConsole - Edit App.config
 
 An Administrator's Console in openEAS is dedicated to a single implementation, in this case "MAService".  Therefore the port number in the "App.config" file under the "MAServiceConsole" folder must be also be edited so that **it matches the port number used above for the service**.
 
