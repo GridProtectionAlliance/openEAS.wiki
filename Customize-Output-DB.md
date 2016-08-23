@@ -1,6 +1,6 @@
 [Previous Step](Customize App.config)
 
-## Save Results
+## Save Results in openXDA
 
 A database table is used to receive data from analytic. The "MAService.sql" file under the "Data" folder in the project solution is used to define that output database table as shown below:
 
