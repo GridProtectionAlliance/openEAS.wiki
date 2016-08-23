@@ -7,7 +7,7 @@ To demonstrate the openEAS concept and confirm that the template provided perfor
 1. incipient cable fault detection
 2. capacitor switching transients
 
-Both demonstration implementations incorporate proprietary algorithms (as DLLs) developed by EPRI and their contractors in Matlab and interfaced through openEAS to openXDA and to the Open PQ Dashboard.
+Both demonstration implementations incorporate proprietary algorithms (as DLLs) developed by EPRI and their contractors in Matlab and interfaced through openEAS to openXDA for input data and to the Open PQ Dashboard to display results.
 
 The openEAS template is developed using the concept of a ‘sandbox’, which is an isolated computing resource to protect other processes. The template code is located on Github in a file called ‘openEAS-master.zip’.
 
