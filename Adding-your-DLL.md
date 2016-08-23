@@ -90,6 +90,7 @@ Code Example:
 
 
 Code Example:
+
         public override void Load(DbAdapterContainer dbAdapterContainer)
         {
             int resultsCount = m_results.Count;
