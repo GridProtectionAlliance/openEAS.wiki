@@ -9,7 +9,7 @@ To demonstrate the openEAS concept and confirm that the template provided perfor
 
 Both demonstration implementations incorporate proprietary algorithms (as DLLs) developed by EPRI and their contractors in Matlab and interfaced through openEAS to openXDA for input data and to the Open PQ Dashboard to display results.
 
-The openEAS template is developed using the concept of a ‘sandbox’, which is an isolated computing resource to protect other processes. The template code is located on Github in a file called ‘openEAS-master.zip’.
+The openEAS template is developed using the concept of a ‘sandbox’, which is an isolated computing resource to protect other processes.
 
 ## openECA Design Approach
 
