@@ -9,7 +9,7 @@ Using the openECA template requires planning / design to enable sending data to 
 * Construct the DLL input arrays from the event data in openXDA
 * Invoke the DLL
 * Handle DLL results -- saving them in openXDA 
-* Optionally provide notifications -- such as an email -- based on these results.
+* Optionally provide notifications -- such as an email -- based on these results
 * Display the results saved in openXDA in the PQ Dashboard
 
 ### Typical Input Arrays
