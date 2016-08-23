@@ -16,7 +16,7 @@ openECA is a development template for the [openXDA](https://github.com/GridProte
 * [Configure the output database](Customize Output DB)
 
 ## Include Your Analytic
-* [Step 1]()
+* [Analytic Planning](Analytic Planning)
 
 ## Display Results in the PQ Dashboard
 * [Step 1]()
