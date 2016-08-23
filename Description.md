@@ -1,6 +1,6 @@
-openEAS provides a template development of a Windows Service using Visual Studio embed externally developed (such as in MatLab) analytic services within a platform that can obtain input data from openXDA and store analytic results to openXDA for display in other tools -- such as EPRI Open PQ Dashboard.
+openEAS is a Visual Studio development template for a Windows Service that embeds an externally developed DLL (such as one from MatLab) within a platform that can obtain input data from openXDA and store analytic results to openXDA for display in other tools -- such as EPRI Open PQ Dashboard.
 
-It is designed to facilitate and simplify the process of incorporating research-grade analytics into openXDA while isolating openXDA from potential issues that could be introduced by them. Implementations of openEAS can take advantage of analytics developed in Matlab or other platforms without modifying core openXDA code. 
+openEAS is designed to facilitate and simplify the process of incorporating research-grade analytics into openXDA while isolating openXDA from potential issues that could be introduced by them. Implementations of openEAS can take advantage of analytics developed in Matlab or other platforms without modifying core openXDA code. 
 
 To demonstrate the openEAS concept, two implementations of openEAS have been developed with EPRI funding:
 
