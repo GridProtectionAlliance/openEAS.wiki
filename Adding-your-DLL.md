@@ -222,7 +222,6 @@ CSA Code Example:
                         result.OutQConditionMPFI, result.OutQConditionPFA, result.OutQConditionPFB, result.OutQConditionPFC, result.OutRestrikeFlag.ToString(), result.OutRestrikeNum, result.OutRestrikePHA.ToString(),
                         result.OutRestrikePHB.ToString(), result.OutRestrikePHC.ToString(), result.OutVTHDFlag.ToString(), result.OutVTHDBefore, result.OutVTHDAfter, result.OutVthDIncrease);
                     resultID = connection.ExecuteScalar<int>("SELECT @@IDENTITY");
-
                 }
             }
 
