@@ -208,7 +208,6 @@ CSA Code Example:
         {
             // Write analysis results to the database
             int resultsCount = m_results.Count;
-            int resultID;
 
             using (AdoDataConnection connection = new AdoDataConnection(dbAdapterContainer.Connection, typeof(SqlDataAdapter), false))
             {
@@ -221,7 +220,6 @@ CSA Code Example:
                         result.OutVoltagesMean, result.OutQConditionRPBFlag.ToString(), result.OutQConditionMRPC, result.OutQConditionRPCA, result.OutQConditionRPCB, result.OutQConditionRPCB, 
                         result.OutQConditionMPFI, result.OutQConditionPFA, result.OutQConditionPFB, result.OutQConditionPFC, result.OutRestrikeFlag.ToString(), result.OutRestrikeNum, result.OutRestrikePHA.ToString(),
                         result.OutRestrikePHB.ToString(), result.OutRestrikePHC.ToString(), result.OutVTHDFlag.ToString(), result.OutVTHDBefore, result.OutVTHDAfter, result.OutVthDIncrease);
-                    resultID = connection.ExecuteScalar<int>("SELECT @@IDENTITY");
                 }
             }
 
