@@ -2,7 +2,7 @@
 
 Data stored in the openXDA database by the MAService can be displayed in the PQ Dashboard through a few simple steps.
 
-To build a webpage for MAService data, locate the file "EASDetailsTemplate.aspx" in the Open PQ Dashboard solution.  Copy and paste this page, then change the name to match the name of your service, e.g., "MAService.aspx" as shown below:
+To build a webpage for MAService data, locate the file "EASServiceTemplate.aspx" in the Open PQ Dashboard solution.  Copy and paste this page, then change the name to match the name of your service, e.g., "MAService.aspx" as shown below:
 
 ![PQDash Files Image](http://www.gridprotectionalliance.org/images/products/openEAS/pqdwebpage.png)
 
