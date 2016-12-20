@@ -231,7 +231,7 @@ CSA Code Example:
 
 While the Sandbox Writer is not required, it is included as a point where results held in memory (see processes above) can be exported to other systems such as creation of a email.  It has its origins in openXDA.  Those wanting to use this method can browse openXDA code for examples.
 
-[Next Step](Dashboard Integration)
+[Next Step](Generating and Using the Installer)
 
 ***
 
