@@ -1,4 +1,4 @@
-[Previous Step](Adding your DLL)
+[Previous Step](Generating and Using the Installer)
 
 Data stored in the openXDA database by the MAService can be displayed in the PQ Dashboard through a few simple steps.
 
