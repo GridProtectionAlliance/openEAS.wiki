@@ -233,6 +233,6 @@ While the Sandbox Writer is not required, it is included as a point where result
 
 [Next Step](Generating and Using the Installer)
 
--+-
+***
 
-[Home](Home) -+- [Benefits](Benefits) -+- [Analytic Intro](Analytics Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Analytic Intro](Analytics Intro)
