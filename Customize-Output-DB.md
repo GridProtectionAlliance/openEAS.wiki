@@ -6,9 +6,11 @@ An openXDA database table is used to receive data from analytic. The "MAService.
 
 ![Solution Explorer Image](http://www.gridprotectionalliance.org/images/products/openEAS/solutionexplorer3.png) 
 
-To edit this file, double click on it.  As seen below, the default table name is "MyResult".  This should be changed to something meaningful such as "PennCableResult" or "YaleCapResult"
+To edit this file, double click on it.  As seen below, the default table name is "MAServiceResult".
 
-![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit1.png) 
+![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit5.png) 
+
+You will probably want to modify the fields in this table to include the output data from your analytic service. We recommend leaving the EventID field so the result can be tied back to the event that spawned it.
 
 ## Integrate with the PQ Dashboard
 
@@ -16,14 +18,11 @@ Additional changes must be made to "MAService.sql" file if output will be displa
 
 Edit the ‘HasMAServiceResult’ function in "MAService.sql" by:
 * uncommenting the function by deleting all the ‘--’ characters from the beginning of each line
-* changing the name of the stored procedure to something meaningful. e.g., from "HasMAServiceResult" to "HasYaleCapResult".  It's changed below to "HasMyResult".
-* changing the name of the output table to that which was created above. It's changed below to 'MyResult".
+* ensuring that the function returns 1 if and only if the result data is valid.
 
-After making these changes, the procedure looks like:
+After making these changes, the procedure may look like:
 
-![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit4.png) 
-
-Note that this SQL function can be used as-is or can be modified to return a value based on some other specified event criteria. 
+![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit7.png)
 
 
 [Next Step](Analytic Intro)
