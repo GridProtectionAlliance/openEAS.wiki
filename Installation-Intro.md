@@ -2,7 +2,7 @@
 
 openEAS is a development template for the [openXDA](https://github.com/GridProtectionAlliance/openXDA) ecosystem using the EPRI's Open PQ Dashboard for the display of results.  Requirements are:
 
-* Microsoft Visual Studio and the .NET 4.6 framework or higher
+* Microsoft Visual Studio 2015 (Community is fine)
 * [WiX Toolset](http://wixtoolset.org/) to build solution. **Important:** Install WiX Toolset *after* installing Visual Studio
 * A properly installed and configured instance of openXDA
 
