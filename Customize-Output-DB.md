@@ -1,4 +1,4 @@
-[Previous Step](Customize App.config)
+[Previous Step](Customize-App.config)
 
 ## Save Results in openXDA
 
@@ -25,8 +25,8 @@ After making these changes, the procedure may look like:
 ![SQL Edit Image](http://www.gridprotectionalliance.org/images/products/openEAS/sqledit7.png)
 
 
-[Next Step](Analytic Intro)
+[Next Step](Analytic-Intro)
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation-Intro)
