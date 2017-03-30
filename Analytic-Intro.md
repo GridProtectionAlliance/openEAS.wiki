@@ -1,4 +1,4 @@
-[Previous Step](Customize Output DB)
+[Previous Step](Customize-Output-DB)
 
 The purpose of the openEAS is to rapidly develop an automated Windows Service that can invoke an externally created DLL.  The analytics in the DLL would use event data in openXDA for input.  The results returned by the DLL would be saved in an openXDA results table.
 
@@ -23,8 +23,8 @@ Using the openECA template requires planning / design to enable sending data to 
 * "Have valid results" for the analytic process
 *  ... plus the scalar results.
 
-[Next Step](Adding your DLL)
+[Next Step](Adding-your-DLL)
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation-Intro)
