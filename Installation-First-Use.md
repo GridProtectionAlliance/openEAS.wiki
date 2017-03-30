@@ -1,4 +1,4 @@
-[Previous Step](Installation Prep)
+[Previous Step](Installation-Prep)
 
 openEAS is a Microsoft Visual Studio project.  It requires use of the .NET 4.6 (or later) framework.  A [free version of Visual Studio](https://beta.visualstudio.com/downloads/) called Community Edition is available.
 
@@ -14,8 +14,8 @@ The MAService solution also contains "Data" and "Dependencies".
 
 
 
-[Next Step](Customize App.config)
+[Next Step](Customize-App.config)
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation-Intro)
