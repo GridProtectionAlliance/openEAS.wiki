@@ -1,4 +1,4 @@
-[Previous Step](Installation First Use)
+[Previous Step](Installation-First-Use)
 
 ## For the MAService - Edit App.config
 
@@ -16,8 +16,8 @@ You edit "App.config" by double clicking on it.
 
 An Administrator's Console in openEAS is dedicated to a single implementation, in this case "MAService".  Therefore the port number in the "App.config" file under the "MAServiceConsole" folder must be also be edited so that **it matches the port number used above for the service**.
 
-[Next Step](Customize Output DB)
+[Next Step](Customize-Output-DB)
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation-Intro)
