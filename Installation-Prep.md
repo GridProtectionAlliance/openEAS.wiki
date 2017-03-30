@@ -1,4 +1,4 @@
-[Previous Step](Installation Download)
+[Previous Step](Installation-Download)
 
 Some of the downloaded Project Files should be renamed to avoid later confusion with the original files that were downloaded -- particularly if more than one openEAS project will be developed.  For the purpose of this tutorial, we'll name the new openEAS analytics project "MAService" -- My Analysis Service.
 
@@ -8,8 +8,8 @@ Some of the downloaded Project Files should be renamed to avoid later confusion 
 
 You're now ready to open the openEAS project template in Visual Studio.
 
-[Next Step](Installation First Use)
+[Next Step](Installation-First-Use)
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Installation Home](Installation-Intro)
