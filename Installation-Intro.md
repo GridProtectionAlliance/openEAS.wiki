@@ -8,18 +8,18 @@ openEAS is a development template for the [openXDA](https://github.com/GridProte
 
 ## Installation Steps
 
-* [Download the project ZIP file](Installation Download)
-* [Extract the Files](Installation Prep)
-* [Prepare the project template for first use](Installation First Use)
+* [Download the project ZIP file](Installation-Download)
+* [Extract the Files](Installation-Prep)
+* [Prepare the project template for first use](Installation-First-Use)
 
 ## Configuration Steps
-* [Customize the service configuration file](Customize App.config)
-* [Configure the output database](Customize Output DB)
+* [Customize the service configuration file](Customize-App.config)
+* [Configure the output database](Customize-Output-DB)
 
-After installation, you can then add [your analytic](Analytic Intro) and integrate it with the [Open PQ Dashboard](Dashboard Integration).
+After installation, you can then add [your analytic](Analytic-Intro) and integrate it with the [Open PQ Dashboard](Dashboard-Integration).
 
 
-[What's the first step?](Installation Download)
+[What's the first step?](Installation-Download)
 ***
 
 [Home](Home) --- [Benefits](Benefits)
