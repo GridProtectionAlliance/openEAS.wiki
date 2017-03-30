@@ -1,4 +1,4 @@
-[Previous Step](Analytic Intro)
+[Previous Step](Analytic-Intro)
 
 A template which implements inclusion of a DLL is provided the Project Solution under the "Libraries" folder. There are two C# files provided.
 * MAServiceSandBoxOperation.cs
@@ -231,8 +231,8 @@ CSA Code Example:
 
 While the Sandbox Writer is not required, it is included as a point where results held in memory (see processes above) can be exported to other systems such as creation of a email.  It has its origins in openXDA.  Those wanting to use this method can browse openXDA code for examples.
 
-[Next Step](Generating and Using the Installer)
+[Next Step](Generating-and-Using-the-Installer)
 
 ***
 
-[Home](Home) --- [Benefits](Benefits) --- [Analytic Intro](Analytics Intro)
+[Home](Home) --- [Benefits](Benefits) --- [Analytic Intro](Analytics-Intro)
