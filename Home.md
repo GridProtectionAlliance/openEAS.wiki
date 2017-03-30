@@ -12,9 +12,9 @@ For some analytics, deployment using the openEAS template can represent the fina
 
 * [Description](Description)
 * [Benefits](Benefits)
-* [Installation](Installation Intro)
-* [Add Analytics](Analytic Intro)
-* [Display Results in the PQ Dashboard](Dashboard Integration)
+* [Installation](Installation-Intro)
+* [Add Analytics](Analytic-Intro)
+* [Display Results in the PQ Dashboard](Dashboard-Integration)
 
 
 
