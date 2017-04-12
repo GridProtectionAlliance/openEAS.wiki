@@ -1,4 +1,4 @@
-[Previous Step](Adding your DLL)
+[Previous Step](Adding-your-DLL)
 
 Now that your dll is ready to go, you are ready to generate and run the installer for your analytic and service.
 
@@ -20,4 +20,4 @@ Now that your dll is ready to go, you are ready to generate and run the installe
 * Click "Next" to install the openEAS service.  
 ![Figure 7](Images/install5.png)  
 
-[Next Step](Dashboard Integration)
+[Next Step](Dashboard-Integration)
