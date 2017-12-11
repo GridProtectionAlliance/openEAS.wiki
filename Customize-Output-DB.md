@@ -14,7 +14,7 @@ You will probably want to modify the fields in this table to include the output 
 
 ## Integrate with the PQ Dashboard
 
-Additional changes must be made to "MAService.sql" file if output will be displayed in the EPRI's Open PQ Dashboard. 
+Additional changes must be made to "MAService.sql" file if output will be displayed in EPRI's Open PQ Dashboard. 
 
 Edit the ‘HasMAServiceResult’ function in "MAService.sql" by:
 * uncommenting the function by deleting all the ‘--’ characters from the beginning of each line
